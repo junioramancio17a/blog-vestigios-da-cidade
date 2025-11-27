@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newsletter - Vestígios da Cidade</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+html, body {
+  margin: 0;
+  background-color: #E5E3DF;
+  font-family: 'Inter', sans-serif;
+  color: #3E3E3E;
+  text-align: center;
+}
+
+header {
+  background-color: #E5E3DF;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #3E3E3E;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+nav {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+nav a {
+  font-family: 'Poppins', sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #3E3E3E;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #5D6A5E;
+}
+
+.container {
+  background-color: #fff;
+  width: 90%;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input[type="email"] {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #3E3E3E;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+button {
+  background-color: #9C6A4B;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #5D6A5E;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">VESTÍGIOS DA CIDADE</div>
+  <nav>
+    <a href="index.html">Blog</a>
+    <a href="mapa.html">Mapa da Cidade</a>
+    <a href="newsletter.html">Newsletter</a>
+    <a href="index.html#sobre">Sobre</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2 style="font-family:'Space Grotesk', sans-serif; color:#5D6A5E;">Assine nossa Newsletter</h2>
+  <p style="font-family:'Inter', sans-serif; color:#9C6A4B;">Receba novidades e novas histórias sobre São Paulo direto no seu e-mail.</p>
+  <form>
+    <input type="email" placeholder="Digite seu e-mail" required>
+    <br>
+    <button type="submit">Inscrever-se</button>
+  </form>
+</div>
+
+<button class="link-btn" onclick="window.location.href='index.html'">Voltar ao Blog</button>
+
+</body>
+</html>
+
+
